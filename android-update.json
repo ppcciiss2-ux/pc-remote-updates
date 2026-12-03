@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "0.5.3",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.5.3/PcRemote-android-0.5.3.apk",
-    "sha256":  "A96076A1A20FAA41366AE4FD274811304D40C6A3A449C72F5CA557D2F0852E34",
-    "notes":  "예약 날짜 계산·예약 삭제 확인, 원격 조종 오류 화면, 어두운 테마 표시줄, 화면 이탈 시 오류 문구 수정"
+    "versionCode":  10,
+    "versionName":  "0.6.0",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.6.0/PcRemote-android-0.6.0.apk",
+    "sha256":  "427630C5D2EB35C7DF5ECDC50A9B1353C5213A9C921AF4D962604A68C579F3A9",
+    "notes":  "홈 화면 개편, [홈]/[진단] 하단 탭 및 상세 진단 추가, 드라이브·게임·예약 상태 표시, 클립보드·웹 링크 전송 및 크롬 원격 바로가기"
 }
