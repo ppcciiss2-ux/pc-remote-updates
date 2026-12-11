@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.0",
-    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.2.0/PcRemoteSetup-1.2.0.exe",
-    "sha256":  "0969BA1F08FA8E76E258FC37A740DAF0016F212C646009EFDAA769B8418D9440",
-    "notes":  "원격 조종 제외·클립보드 및 웹 링크 전송 추가, 모바일 상세 진단과 드라이브·게임·예약 상태 요약 지원"
+    "version":  "1.2.1",
+    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.2.1/PcRemoteSetup-1.2.1.exe",
+    "sha256":  "632E448EC7FDE9EFDB23FB0492846368388EE4A5CC9DBA27E161D27ED6ABF27A",
+    "notes":  "재부팅 에이전트 즉시 기동, STOVE 계정 전환 복구, 게임 실행 중 멈춤·취소 개선"
 }
