@@ -1,7 +1,7 @@
 {
-    "versionCode":  11,
-    "versionName":  "0.6.1",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.6.1/PcRemote-android-0.6.1.apk",
-    "sha256":  "32872E231DFFDB82381B30D89DF1310314CBB98E5F915A0D8A9A830E187B463D",
-    "notes":  "게임 실행 확인 중 취소 지원, 연결 끊김 시 실행 중 표시 정리"
+    "versionCode":  12,
+    "versionName":  "0.7.0",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.7.0/PcRemote-android-0.7.0.apk",
+    "sha256":  "4334D0B0266E34E263936EBE4E34DCD454DC8624200C60919B0DF4236DA52E29",
+    "notes":  "AI 사용량 홈 카드·위젯, 하루 사용 요약, 클라우드플레어 사용량 추가"
 }
