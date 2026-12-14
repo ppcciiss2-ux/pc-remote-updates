@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.1",
-    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.2.1/PcRemoteSetup-1.2.1.exe",
-    "sha256":  "632E448EC7FDE9EFDB23FB0492846368388EE4A5CC9DBA27E161D27ED6ABF27A",
-    "notes":  "재부팅 에이전트 즉시 기동, STOVE 계정 전환 복구, 게임 실행 중 멈춤·취소 개선"
+    "version":  "1.3.0",
+    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.3.0/PcRemoteSetup-1.3.0.exe",
+    "sha256":  "7F2B0E66479583743BE27076CA566D80A17FC107602C0D627B3BACC66CEE1CD3",
+    "notes":  "AI 사용량 조회·하루 사용 요약·클라우드플레어 사용량 연동 추가"
 }
