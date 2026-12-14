@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "0.7.1",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.7.1/PcRemote-android-0.7.1.apk",
-    "sha256":  "0594CA086843699A9FCD75EF2ADFF7A4D9F4B101198AE4F418BFC09EFA4E792E",
-    "notes":  "Android AI 사용량 위젯·카드 디자인 개편, agy Gemini 한도 표시, 롤·니케·스팀 바로 실행"
+    "versionCode":  14,
+    "versionName":  "0.8.0",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.8.0/PcRemote-android-0.8.0.apk",
+    "sha256":  "8D721D4C638EA5F3894441935E7AD13CF86D4A7E18FE1C4E68F383D5FA0D3E2E",
+    "notes":  "Paseo 실시간 작업 현황 앱 카드 및 별도 홈 화면 위젯 추가"
 }
