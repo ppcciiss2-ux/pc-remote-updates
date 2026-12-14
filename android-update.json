@@ -1,7 +1,7 @@
 {
-    "versionCode":  12,
-    "versionName":  "0.7.0",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.7.0/PcRemote-android-0.7.0.apk",
-    "sha256":  "4334D0B0266E34E263936EBE4E34DCD454DC8624200C60919B0DF4236DA52E29",
-    "notes":  "AI 사용량 홈 카드·위젯, 하루 사용 요약, 클라우드플레어 사용량 추가"
+    "versionCode":  13,
+    "versionName":  "0.7.1",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.7.1/PcRemote-android-0.7.1.apk",
+    "sha256":  "0594CA086843699A9FCD75EF2ADFF7A4D9F4B101198AE4F418BFC09EFA4E792E",
+    "notes":  "Android AI 사용량 위젯·카드 디자인 개편, agy Gemini 한도 표시, 롤·니케·스팀 바로 실행"
 }
