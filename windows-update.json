@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.1",
-    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.3.1/PcRemoteSetup-1.3.1.exe",
-    "sha256":  "1DE27DDD5C250E167546C8F57D59AE9B5A12EB2A9239639B6115F2A73615332C",
-    "notes":  "데스크톱 대시보드 AI 사용량·하루 요약·Cloudflare 카드 추가, agy Gemini 한도 조회, 롤·니케·스팀 바로 실행"
+    "version":  "1.4.0",
+    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.4.0/PcRemoteSetup-1.4.0.exe",
+    "sha256":  "255A6731020B2A34D567A750776ED41B7B7DFE334C1F28431CB1CCBAC5073001",
+    "notes":  "Paseo 실시간 작업 현황(데스크톱 대시보드 카드·Helper/Agent 수집) 추가"
 }
