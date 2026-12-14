@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.0",
-    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.3.0/PcRemoteSetup-1.3.0.exe",
-    "sha256":  "7F2B0E66479583743BE27076CA566D80A17FC107602C0D627B3BACC66CEE1CD3",
-    "notes":  "AI 사용량 조회·하루 사용 요약·클라우드플레어 사용량 연동 추가"
+    "version":  "1.3.1",
+    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.3.1/PcRemoteSetup-1.3.1.exe",
+    "sha256":  "1DE27DDD5C250E167546C8F57D59AE9B5A12EB2A9239639B6115F2A73615332C",
+    "notes":  "데스크톱 대시보드 AI 사용량·하루 요약·Cloudflare 카드 추가, agy Gemini 한도 조회, 롤·니케·스팀 바로 실행"
 }
