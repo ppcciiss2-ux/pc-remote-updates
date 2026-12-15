@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "0.8.0",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.8.0/PcRemote-android-0.8.0.apk",
-    "sha256":  "8D721D4C638EA5F3894441935E7AD13CF86D4A7E18FE1C4E68F383D5FA0D3E2E",
-    "notes":  "Paseo 실시간 작업 현황 앱 카드 및 별도 홈 화면 위젯 추가"
+    "versionCode":  15,
+    "versionName":  "0.8.1",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.8.1/PcRemote-android-0.8.1.apk",
+    "sha256":  "65073DC5BFDF1C509801E77B6E981519AA9208B24F5A7ECDD83F848D1529E8D5",
+    "notes":  "디자인 개편, 볼륨 키·위젯·연결 표시 안정성 개선"
 }
