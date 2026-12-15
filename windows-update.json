@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.0",
-    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.4.0/PcRemoteSetup-1.4.0.exe",
-    "sha256":  "255A6731020B2A34D567A750776ED41B7B7DFE334C1F28431CB1CCBAC5073001",
-    "notes":  "Paseo 실시간 작업 현황(데스크톱 대시보드 카드·Helper/Agent 수집) 추가"
+    "version":  "1.4.1",
+    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.4.1/PcRemoteSetup-1.4.1.exe",
+    "sha256":  "6B769843A0C239BA76602608BD23194691197A96803B58408061A5716CD1EDE0",
+    "notes":  "디자인 개편, 예약·강제 종료·중계 표시 안정성 개선"
 }
