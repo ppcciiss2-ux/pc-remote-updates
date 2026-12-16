@@ -1,7 +1,7 @@
 {
-    "versionCode":  15,
-    "versionName":  "0.8.1",
-    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-0.8.1/PcRemote-android-0.8.1.apk",
-    "sha256":  "65073DC5BFDF1C509801E77B6E981519AA9208B24F5A7ECDD83F848D1529E8D5",
-    "notes":  "디자인 개편, 볼륨 키·위젯·연결 표시 안정성 개선"
+    "versionCode":  16,
+    "versionName":  "1.5.0",
+    "apkUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/android-1.5.0/PcRemote-android-1.5.0.apk",
+    "sha256":  "5D8224C60E3EF82151AAC0ECB006924B84BD9EAD13424686785C35D4E1A3AD99",
+    "notes":  "모바일 화면·위젯 개편, AI 사용량 탭, PC 신원 확인 (PC·휴대폰 함께 1.5.0, QR 재등록 필요)"
 }
