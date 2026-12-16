@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.1",
-    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.4.1/PcRemoteSetup-1.4.1.exe",
-    "sha256":  "6B769843A0C239BA76602608BD23194691197A96803B58408061A5716CD1EDE0",
-    "notes":  "디자인 개편, 예약·강제 종료·중계 표시 안정성 개선"
+    "version":  "1.5.0",
+    "setupUrl":  "https://github.com/ppcciiss2-ux/pc-remote-updates/releases/download/windows-1.5.0/PcRemoteSetup-1.5.0.exe",
+    "sha256":  "1A7D8AE6966D0494D699FC941510A2A6A411A5C36611FDA2F8F08DCF86B2017F",
+    "notes":  "모바일 화면·위젯 개편, AI 사용량 보관, PC 신원 확인 (PC·휴대폰 함께 1.5.0, 휴대폰 QR 재등록 필요)"
 }
